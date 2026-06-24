@@ -1,0 +1,88 @@
+# Flutter Installation Guide (Linux)
+
+This guide explains how to install Flutter SDK on a Linux system and build your first APK.
+
+---
+
+## 1. Install Flutter SDK
+
+Open terminal and run:
+
+cd ~
+git clone https://github.com/flutter/flutter.git -b stable
+
+---
+
+## 2. Add Flutter to PATH (temporary)
+
+export PATH="$PATH:$HOME/flutter/bin"
+
+Check installation:
+
+flutter --version
+
+---
+
+## 3. Verify setup
+
+Run:
+
+flutter doctor
+
+This command checks your system and shows missing dependencies.
+
+If Android toolchain is missing, you may need Android Studio or Java.
+
+---
+
+## 4. Make PATH permanent
+
+For bash users:
+
+echo 'export PATH="$PATH:$HOME/flutter/bin"' >> ~/.bashrc
+source ~/.bashrc
+
+For zsh users:
+
+echo 'export PATH="$PATH:$HOME/flutter/bin"' >> ~/.zshrc
+source ~/.zshrc
+
+---
+
+## 5. Install Java (if required)
+
+If flutter doctor shows Android issues:
+
+sudo apt install openjdk-17-jdk
+
+---
+
+## 6. Build APK
+
+Go to your project folder:
+
+cd ~/mobile_app
+flutter pub get
+flutter build apk
+
+---
+
+## 7. Common Fixes
+
+### Flutter not found
+Make sure PATH is set correctly:
+
+echo $PATH
+
+### Android issues
+Install Android Studio or run:
+
+flutter doctor --android-licenses
+
+---
+
+## Done 🎉
+
+You can now build Flutter apps and generate APK files successfully
+
+Dev by Missari
