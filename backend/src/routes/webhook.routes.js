@@ -1,0 +1,1 @@
+const express = require('express'); const router = express.Router(); router.post('/tap', (req, res) => { res.status(200).send('Webhook received'); }); module.exports = router;

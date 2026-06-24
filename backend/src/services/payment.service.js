@@ -1,0 +1,1 @@
+exports.verifyPayment = async () => true;

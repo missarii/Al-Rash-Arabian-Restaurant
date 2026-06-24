@@ -1,0 +1,1 @@
+exports.sendPush = async () => true;

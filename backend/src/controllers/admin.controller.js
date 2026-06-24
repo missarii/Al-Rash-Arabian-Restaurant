@@ -1,0 +1,1 @@
+exports.getStats = async (req, res) => { res.status(200).json({ users: 10, orders: 5 }); };

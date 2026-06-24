@@ -1,0 +1,1 @@
+const express = require('express'); const router = express.Router(); const { createCharge } = require('../controllers/payment.controller'); router.post('/charge', createCharge); module.exports = router;

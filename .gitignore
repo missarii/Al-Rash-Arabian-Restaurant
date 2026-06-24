@@ -1,0 +1,31 @@
+# Node / Express
+node_modules/
+npm-debug.log
+.env
+logs/
+uploads/
+
+# React / Next.js
+.next/
+out/
+build/
+coverage/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.jks
+*.keystore
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
