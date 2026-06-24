@@ -1,0 +1,79 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter 
+
+## exception
+
+FileSystemException: FileSystemException: writeFrom failed, path = '/tmp/flutter/bin/cache/flutter_version_check.stamp' (OS Error: Disk quota exceeded, errno = 122)
+
+```
+#0      _RandomAccessFile.writeFromSync (dart:io/file_impl.dart:905:7)
+#1      _File.writeAsBytesSync (dart:io/file_impl.dart:646:14)
+#2      _File.writeAsStringSync (dart:io/file_impl.dart:668:5)
+#3      ForwardingFile.writeAsStringSync (package:file/src/forwarding/forwarding_file.dart:150:16)
+#4      ErrorHandlingFile.writeAsStringSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:279:22)
+#5      _runSync (package:flutter_tools/src/base/error_handling_io.dart:600:14)
+#6      ErrorHandlingFile.writeAsStringSync (package:flutter_tools/src/base/error_handling_io.dart:278:5)
+#7      Cache.setStampFor (package:flutter_tools/src/cache.dart:673:35)
+#8      VersionCheckStamp.store (package:flutter_tools/src/version.dart:798:30)
+#9      FlutterVersion._getLatestAvailableFlutterDate (package:flutter_tools/src/version.dart:338:31)
+<asynchronous suspension>
+#10     FlutterVersion.checkFlutterVersionFreshness (package:flutter_tools/src/version.dart:285:47)
+<asynchronous suspension>
+#11     FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:383:11)
+<asynchronous suspension>
+#12     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+<asynchronous suspension>
+#13     FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:364:5)
+<asynchronous suspension>
+#14     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:130:9)
+<asynchronous suspension>
+#15     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+<asynchronous suspension>
+#16     main (package:flutter_tools/executable.dart:93:3)
+<asynchronous suspension>
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.44.3, on Arch Linux 6.18.3-arch1-1, locale en_US.UTF-8)
+    • Flutter version 3.44.3 on channel stable at /tmp/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision e1fd963c6f (5 days ago), 2026-06-18 14:59:18 -0700
+    • Engine revision 36335019a8
+    • Dart version 3.5.3
+    • DevTools version 2.37.3
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 34.0.0)
+    • Android SDK at /tmp/android_sdk
+    • Platform android-34, build-tools 34.0.0
+    • ANDROID_HOME = /tmp/android_sdk
+    • Java binary at: /usr/bin/java
+    • Java version OpenJDK Runtime Environment (build 25.0.1)
+    • All Android licenses accepted.
+
+[✗] Chrome - develop for the web (Cannot find Chrome executable at google-chrome)
+    ! Cannot find Chrome. Try setting CHROME_EXECUTABLE to a Chrome executable.
+
+[✓] Linux toolchain - develop for Linux desktop
+    • clang version 21.1.6
+    • cmake version 4.2.1
+    • ninja version 1.13.2
+    • pkg-config version 2.5.1
+
+[!] Android Studio (not installed)
+    • Android Studio not found; download from https://developer.android.com/studio/index.html
+      (or visit https://flutter.dev/to/linux-android-setup for detailed instructions).
+
+[✓] Connected device (1 available)
+    • Linux (desktop) • linux • linux-x64 • Arch Linux 6.18.3-arch1-1
+
+[✓] Network resources
+    • All expected network resources are available.
+
+! Doctor found issues in 2 categories.
+```
